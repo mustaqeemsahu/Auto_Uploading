@@ -53,27 +53,27 @@ class Config:
 
     SOURCE_CHANNELS = _list("SOURCE_CHANNELS", "-1003587289513")
     # Fallback anime channel, and the public announcement channel.
-    DESTINATION_CHANNEL = _get("DESTINATION_CHANNEL", "-1004231972035")
-    ANNOUNCEMENT_CHANNEL = _get("ANNOUNCEMENT_CHANNEL", "") or DESTINATION_CHANNEL
-    LOG_CHANNEL = _get("LOG_CHANNEL", "")           # can also be set with /setlogchannel
-    BATCH_CHANNEL = _get("BATCH_CHANNEL", "")       # can also be set with /setbatchchannel
+    DESTINATION_CHANNEL = _get("DESTINATION_CHANNEL", "-1006060245328")
+    ANNOUNCEMENT_CHANNEL = _get("ANNOUNCEMENT_CHANNEL", "-1004231972035") or DESTINATION_CHANNEL
+    LOG_CHANNEL = _get("LOG_CHANNEL", "-1005687567816")           # can also be set with /setlogchannel
+    BATCH_CHANNEL = _get("BATCH_CHANNEL", "-1006070147341")       # can also be set with /setbatchchannel
 
     RENAME_BOT = _get("RENAME_BOT", "@AdvFileRenameBot")
-    FILE_STORE_BOT = _get("FILE_STORE_BOT", "@Naruto_AnimeRobot")
+    FILE_STORE_BOT = _get("FILE_STORE_BOT", "@MasterRengokuRobot")
 
     # ==================================================================
     # 3) BRANDING / LINKS (used by both English and Hindi posts)
     # ==================================================================
     PROVIDER_USERNAME = _get("PROVIDER_USERNAME", "@Anime_Stream_Zone")
     MAIN_CHANNEL_TEXT = _get("MAIN_CHANNEL_TEXT", "")
-    MAIN_CHANNEL_URL = _get("MAIN_CHANNEL_URL", "")
+    MAIN_CHANNEL_URL = _get("MAIN_CHANNEL_URL", "https://t.me/Anime_Stream_Zone")
     if not MAIN_CHANNEL_URL:
         _main_match = re.search(r"@([A-Za-z0-9_]{5,})", MAIN_CHANNEL_TEXT)
         MAIN_CHANNEL_URL = f"https://t.me/{_main_match.group(1)}" if _main_match else ""
-    CHAT_SEARCH_GROUP_URL = _get("CHAT_SEARCH_GROUP_URL", "")
-    ANIME_FOLDERS_URL = _get("ANIME_FOLDERS_URL", "")
-    ADULT_CHANNEL_URL = _get("ADULT_CHANNEL_URL", "")
-    DIRECT_SEARCH_BOT_URL = _get("DIRECT_SEARCH_BOT_URL", "")
+    CHAT_SEARCH_GROUP_URL = _get("CHAT_SEARCH_GROUP_URL", "https://t.me/+-76M5yVFh9oyMjc0")
+    ANIME_FOLDERS_URL = _get("ANIME_FOLDERS_URL", "https://t.me/+5kjokmWxv-Q2Y2U0")
+    ADULT_CHANNEL_URL = _get("ADULT_CHANNEL_URL", "https://t.me/Adult_Stream_Zone")
+    DIRECT_SEARCH_BOT_URL = _get("DIRECT_SEARCH_BOT_URL", "https://t.me/MahiruAnimeBot?start")
     # Optional Telegram sticker file_id sent after each post (or use /setpoststicker).
     POST_STICKER_FILE_ID = _get("POST_STICKER_FILE_ID", "")
 
