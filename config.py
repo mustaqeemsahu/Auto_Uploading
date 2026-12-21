@@ -109,16 +109,16 @@ class Config:
     HINDI_MONGO_DB = _get("HINDI_MONGO_DB", "mahiru_hindi_uploader")
 
     # Hindi source channel(s) that post "Episode NN | #Added" announcements.
-    HINDI_SOURCE_CHANNELS = _list("HINDI_SOURCE_CHANNELS", "")
+    HINDI_SOURCE_CHANNELS = _list("HINDI_SOURCE_CHANNELS", "-1002856637775")
     # Hindi-only bots (not the English ones).
-    HINDI_RENAME_BOT = _get("HINDI_RENAME_BOT", "")
-    HINDI_FILE_STORE_BOT = _get("HINDI_FILE_STORE_BOT", "")
+    HINDI_RENAME_BOT = _get("HINDI_RENAME_BOT", "@TheAutoRenameBot")
+    HINDI_FILE_STORE_BOT = _get("HINDI_FILE_STORE_BOT", "@Naruto_AnimeRobot")
     # Renamed files go here (with the caption below) before the File Store bot.
-    HINDI_DUMP_CHANNEL = _get("HINDI_DUMP_CHANNEL", "")
+    HINDI_DUMP_CHANNEL = _get("HINDI_DUMP_CHANNEL", "-1005871982115")
     # Where Hindi posts go when no channel is saved with /addhindichannel.
-    HINDI_DESTINATION_CHANNEL = _get("HINDI_DESTINATION_CHANNEL", "")
-    HINDI_ANNOUNCEMENT_CHANNEL = _get("HINDI_ANNOUNCEMENT_CHANNEL", "")
-    HINDI_BATCH_CHANNEL = _get("HINDI_BATCH_CHANNEL", "")   # or /setbatchchannel hindi ...
+    HINDI_DESTINATION_CHANNEL = _get("HINDI_DESTINATION_CHANNEL", "-1006060245328")
+    HINDI_ANNOUNCEMENT_CHANNEL = _get("HINDI_ANNOUNCEMENT_CHANNEL", "-1003840586433")
+    HINDI_BATCH_CHANNEL = _get("HINDI_BATCH_CHANNEL", "-1005914330695")   # or /setbatchchannel hindi ...
 
     # Audio text of Hindi episode posts ("Audio - Hindi [ Official ]").
     HINDI_AUDIO_LABEL = _get("HINDI_AUDIO_LABEL", "Hindi [ Official ]")
