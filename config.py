@@ -56,7 +56,7 @@ class Config:
     # 2) ENGLISH FLOW - edit here
     # ==================================================================
     MONGO_DB = _get("MONGO_DB", "mahiru_auto_uploader")
-    ADMIN_IDS = {int(x) for x in _list("ADMIN_IDS", "8675848544")}
+    ADMIN_IDS = {int(x) for x in _list("ADMIN_IDS", "8887017815")}
 
     SOURCE_CHANNELS = _list("SOURCE_CHANNELS", "-1003587289513")
     # Fallback anime channel, and the public announcement channel.
@@ -117,7 +117,7 @@ class Config:
     HINDI_MONGO_DB = _get("HINDI_MONGO_DB", "mahiru_hindi_uploader")
 
     # Hindi source channel(s) that post "Episode NN | #Added" announcements.
-    HINDI_SOURCE_CHANNELS = _list("HINDI_SOURCE_CHANNELS", "-1005697599520")
+    HINDI_SOURCE_CHANNELS = _list("HINDI_SOURCE_CHANNELS", "-1002856637775")
     # Hindi-only bots (not the English ones).
     HINDI_RENAME_BOT = _get("HINDI_RENAME_BOT", "@TheAutoRenameBot")
     HINDI_FILE_STORE_BOT = _get("HINDI_FILE_STORE_BOT", "@Naruto_AnimeRobot")
